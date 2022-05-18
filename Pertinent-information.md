@@ -26,7 +26,11 @@ we mainly learn:-
 
 ## description:-"Some industries are in need of a bot which can deliver different items to employees and workers"
 
+# Goals:-
 
+# literature survey:-
+
+# components used:- 
 
 
 
