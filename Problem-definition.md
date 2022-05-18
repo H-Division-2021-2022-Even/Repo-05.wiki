@@ -32,7 +32,8 @@
 |4.| It should buzz for giving alerts|
 |5.| It should have waterproof feature|
 |6.| It should have Bluetooth connectivity |
-### Problem Definition 1.1: Design 
+### Problem Definition 1.1:- 
+Design a semi automatic item delivery bot. It should be user friendly and feature a top cover to protect items being carried. The material chosen to make the bot should be readily available and have properties such as waterproofing and flexibility in case of damage. 
 ## Constraints:
 |Sl.No| Constraint|
 |-----|-----------|
