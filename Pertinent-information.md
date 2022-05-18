@@ -65,6 +65,9 @@ Delivery robots can perform several tasks in hospital settings to reduce operati
 |10|buzzer|
 |11|lcd display|
 |12|usb cable|
+|13|bred board|
+|14|wheels|
+|15|bluetooth device|
 
 
 
