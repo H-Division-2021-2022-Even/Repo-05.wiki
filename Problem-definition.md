@@ -46,7 +46,7 @@ Design a semi automatic item delivery bot. It should be user friendly and featur
 |7.| The speed should be slow |
 |8.| Should work properly within the range of temperature|
 ### Problem Definition 1.2:-
-The bot should be able to carry a maximum load of 3kg and its size should be 2ft*2ft*3ft.The diameter of the wheels should not exceed 6cm and weight of the wheels should not exceed. Its speed should be slow and able to work properly within the range of temperature.  
+The bot should be able to carry a maximum load of 3kg and its size should be 2ft*2ft*3ft.The diameter of the wheels should not exceed 6cm and weight of the wheels should not exceed. Its speed should be slow and able to work properly within the range of temperature. The overall weight of the bot should not exceed 4 to 5kg. The maximum cost should be Rs.5000 . 
 ## Functions:
 |Sl.No| Function|
 |-----|---------|
@@ -54,3 +54,7 @@ The bot should be able to carry a maximum load of 3kg and its size should be 2ft
 |2.| It should display the speed, direction to be turned|
 |3.| It should display the message after items are loaded and unloaded|
 |4.| It should alert when there is an error|
+|5.| It should dodge obstacles|
+|6.| Indicating whether the bot is on/off| 
+### Problem Definition 1.3:-
+The bot should display the speed with which it is travelling and direction to be turned. It should also display a command after the things are loaded and unloaded. It is buzz if there is any error in the system, after loading and unloading the things. It should detect the obstacle and should display command and also should indicate the on/off condition of the bot.
