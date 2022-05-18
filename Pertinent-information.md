@@ -68,6 +68,12 @@ Delivery robots can perform several tasks in hospital settings to reduce operati
 |13|bred board|
 |14|wheels|
 |15|bluetooth device|
+## Reference:
+### YouTube-
+1.https://youtu.be/2QTqGarNZ58
+
+2.https://youtu.be/E31Vzyu0gcI
+
 
 
 
