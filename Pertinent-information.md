@@ -27,6 +27,17 @@ we mainly learn:-
 ## description:-"Some industries are in need of a bot which can deliver different items to employees and workers"
 
 # Goals:-
+1.This machine can be used in some sensitive places like hospital(to deliver to quarantine patients).
+
+2.This machine can reduce human efforts.
+
+3.This can reach to some space restricted places(construction sites). 
+
+4.Can be used in offices.
+
+5.Taking quickest and safest route between between their loading point and destination.
+
+6.Can be used in supermarkets and stores.
 
 # literature survey:-
 
