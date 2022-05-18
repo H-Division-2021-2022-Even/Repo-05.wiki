@@ -1,17 +1,17 @@
 # Functions
 
-|SlNo|Functions from user perspective|Functions from designers perspective| 
+|Sl.No| Functions from user perspective| Functions from designers perspective| 
 |----|-------------------------------|------------------------------------|
-|1|be remote control|blutooth connectivity|
-|2|delivering the items|object detection |
+|1| be remote control| Bluetooth connectivity|
+|2|delivering the items| object detection |
 |3|obstacle detection |remote control|
-|4|waterproof |display on\off|
-|5|buzz when misshap |display when work done|
-|6|buzz when work done |diplay and buzz when mishap|
-|7|storage for items to be placed|led |
+|4|waterproof |display on/off|
+|5|buzz when mishap |display when work done|
+|6|buzz when work done |display and buzz when mishap|
+|7|storage for items to be placed| led |
 |8|slow in speed |capable to holding tray(weight)|
-|9|display pick up while misshap|able to take turns without any errors |
-|10|light in weight and must carry heavy loads|quick actions to commands |
+|9|display pick up while mishap| able to take turns without any errors |
+|10|light in weight and must carry heavy loads| quick actions to commands |
 
 # Function Tree
 ![Screenshot (1)](https://user-images.githubusercontent.com/105070711/168982407-71080bf6-86e0-4336-ae94-b935b971c626.png)
