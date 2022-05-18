@@ -48,7 +48,23 @@ Delivery robots are made to carry small goods from one place to another – they
 ## hospitals 
 Delivery robots can perform several tasks in hospital settings to reduce operational costs. The first set of tasks are for food, medical specimens, and medicine deliveries. With multiple sensors, the delivery robots can navigate the interior layout of the hospitals. They also have an electronic signal that can request an elevator ride to be able to work in multi-story buildings. With security concerns, some delivery robots are equipped with code and a [biometric fingerprint scan](https://en.wikipedia.org/wiki/Fingerprint_scanner) to prevent unauthorized access to the contents inside the robots. As of 2019 there were more than 150 hospitals in the United States and elsewhere that deployed the delivery robots. The second set of tasks is to deliver soiled linen carts and medical waste. These requires heavy duty delivery robots as the weights to carry could be in several hundred pounds (several hundred kilograms)
 
-# components used:- 
+# components used:_
+
+|SLno|components|description|diagram|
+|----|----------|-----------|-------|
+|1|arduino|
+|2|servo motor|
+|3|stepper motor|
+|4|wires|
+|5|rgb lights|
+|5|ultra sonic sensor|
+|6|ir sensor|
+|7|motion sensor|
+|8|dc motor|
+|9|led|
+|10|buzzer|
+|11|lcd display|
+|12|usb cable|
 
 
 
