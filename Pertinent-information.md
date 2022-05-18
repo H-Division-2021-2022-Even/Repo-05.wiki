@@ -56,26 +56,22 @@ Delivery robots can perform several tasks in hospital settings to reduce operati
 |Sl.No| components| description| picture|
 |----|------------|------------|--------|
 |1| Arduino| |![image](https://user-images.githubusercontent.com/105070711/169092768-fe7c3b12-6d56-4558-9dc3-ae112ea3f4e3.png)|
-
-
 |2| servo motor| |![image](https://user-images.githubusercontent.com/105070711/169100905-3fb240f9-2db3-4932-8a6b-8a43aba3c080.png)|
-
 |3| stepper motor| |![image](https://user-images.githubusercontent.com/105070711/169100995-f47671af-bef5-45b0-a5f6-351bd89512ee.png)|
-
 |4| wires| |![image](https://user-images.githubusercontent.com/105070711/169101074-00049e94-36b7-423c-b984-0dccaa7e75d3.png)|
+|5| RGB lights| | |
+|5| ultra sonic sensor| |![image](https://user-images.githubusercontent.com/105070711/169101492-40db9142-8899-40a8-9667-0f0e51f0dec2.png)|
+|6| IR sensor| |![image](https://user-images.githubusercontent.com/105070711/169101574-902908be-468a-4a50-aaea-ebe0815f9dd4.png)|
+|7| motion sensor| |![image](https://user-images.githubusercontent.com/105070711/169101688-17ba58f9-5516-41ea-80bb-798a24ddb6c2.png)|
+|8| dc motor| |![image](https://user-images.githubusercontent.com/105070711/169101795-64e67ba5-3eb7-4aa8-8693-e44c2a47e522.png)|
+|9| led| |![image](https://user-images.githubusercontent.com/105070711/169101906-b089ad2c-896c-418d-8e29-541017786902.png)|
+|10| buzzer| |![image](https://user-images.githubusercontent.com/105070711/169102039-c4617892-26cf-409d-a717-c042ae8a8048.png)|
+|11| lcd display| |![image](https://user-images.githubusercontent.com/105070711/169102113-b26a44ad-1d98-483c-8c76-a726c0999fa4.png)|
+|12| usb cable| |![image](https://user-images.githubusercontent.com/105070711/169102189-cd45d242-d013-4616-8007-b54021e12767.png)|
+|13| bred board| |![image](https://user-images.githubusercontent.com/105070711/169102276-c2d4b062-d61f-490c-8d9c-74da21e5bee9.png)|
+|14| wheels| |![image](https://user-images.githubusercontent.com/105070711/169102338-3964d96b-6e47-416f-9707-8335654bba73.png)|
+|15| Bluetooth device| |![image](https://user-images.githubusercontent.com/105070711/169102440-3a4a85f7-c4ef-4cfa-88fa-75bbc9a8f239.png)|
 
-|5| RGB lights|
-|5| ultra sonic sensor|
-|6| IR sensor|
-|7| motion sensor|
-|8| dc motor|
-|9| led|
-|10| buzzer|
-|11| lcd display|
-|12| usb cable|
-|13| bred board|
-|14| wheels|
-|15| Bluetooth device|
 ## Reference:
 ### YouTube-
 1.https://youtu.be/2QTqGarNZ58
