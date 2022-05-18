@@ -38,13 +38,15 @@ Design a semi automatic item delivery bot. It should be user friendly and featur
 |Sl.No| Constraint|
 |-----|-----------|
 |1.| It should carry a maximum load of 3kg|
-|2.| It's size should be|
+|2.| Its size should be|
 |3.| The maximum cost is Rs.5000|
 |4.| The wheel used should be 6cm in diameter|
 |5.| The weight of the wheel should not exceed|
 |6.| The total weight should be 4 to 5kg|
 |7.| The speed should be slow |
 |8.| Should work properly within the range of temperature|
+### Problem Definition 1.2:-
+The bot should be able to carry a maximum load of 3kg and its size should be 2ft*2ft*3ft.The diameter of the wheels should not exceed 6cm and weight of the wheels should not exceed. Its speed should be slow and able to work properly within the range of temperature.  
 ## Functions:
 |Sl.No| Function|
 |-----|---------|
