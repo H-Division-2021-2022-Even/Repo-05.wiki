@@ -12,3 +12,5 @@
 |8|slow in speed |capable to holding tray(weight)|
 |9|display pick up while misshap|able to take turns without any errors |
 |10|light in weight and must carry heavy loads|quick actions to commands |
+
+# Function Tree
