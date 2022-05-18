@@ -1,6 +1,6 @@
 # Team information 
-|SL NO|NAME|USN|ROLL NUMBER|branch|
-|-----|----|---|-----------|------|
+|Sl.NO| NAME|USN|ROLL NUMBER |BRANCH|
+|-----|-----|---|------------|------|
 |1|Abhiram S K |01fe21bec062|862|electronics and communication|
 |2|Shreya Shanbhag|01fe21bec061|861|electronics and communication|
 |3|Harshit Koliwad|01fe21bec068|868|electronics and communication|
@@ -9,7 +9,7 @@
 # Guide:-Prashant Udapudi
 
 # About engineering exploration:-
-This subject allows us to explore various things related to product building and things related to arduino programming here we learn how to be and work in a team and experience somewhat real life production of a project.
+This subject allows us to explore various things related to product building and things related to Arduino programming here we learn how to be and work in a team and experience somewhat real life production of a project.
 Here we learn about exact process of how a project progresses and completes in steps which builds a base for us students to adjust to a real life production environment easily. 
 
 we mainly learn:- 
@@ -55,10 +55,15 @@ Delivery robots can perform several tasks in hospital settings to reduce operati
 
 |Sl.No| components| description| picture|
 |----|------------|------------|--------|
-|1| Arduino|
-|2| servo motor|
-|3| stepper motor|
-|4| wires|
+|1| Arduino| |![image](https://user-images.githubusercontent.com/105070711/169092768-fe7c3b12-6d56-4558-9dc3-ae112ea3f4e3.png)|
+
+
+|2| servo motor| |![image](https://user-images.githubusercontent.com/105070711/169100905-3fb240f9-2db3-4932-8a6b-8a43aba3c080.png)|
+
+|3| stepper motor| |![image](https://user-images.githubusercontent.com/105070711/169100995-f47671af-bef5-45b0-a5f6-351bd89512ee.png)|
+
+|4| wires| |![image](https://user-images.githubusercontent.com/105070711/169101074-00049e94-36b7-423c-b984-0dccaa7e75d3.png)|
+
 |5| RGB lights|
 |5| ultra sonic sensor|
 |6| IR sensor|
