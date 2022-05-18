@@ -1,4 +1,4 @@
-#Functions
+# Functions
 
 |SlNo|Functions from user perspective|Functions from designers perspective| 
 |----|-------------------------------|------------------------------------|
