@@ -1,27 +1,31 @@
+# Team information 
+|SL NO|NAME|USN|ROLL NUMBER|
+|-----|----|---|-----------|
+|1|Abhiram S K |01fe21bec062|862|
+|2|Shreya Shanbhag|01fe21bec061|861|
+|3|Harshit Koliwad|01fe21bec068|868|
+|4|Pramod Gadwal|01fe21bcs056|815|
+
+# Guide:-Prashant Udapudi
+
 # About engineering exploration:-
-The opportunity to explore materials and discover their potential is constantly evolving. An inquisitive and curious mind is needed to ensure that materials continue to push creative boundaries while still remaining functional under the decorative we deal with the project using components of mechatronics.
+This subject allows us to explore various things related to product building and things related to arduino programming here we learn how to be and work in a team and experience somewhat real life production of a project.
+Here we learn about exact process of how a project progresses and completes in steps which builds a base for us students to adjust to a real life production environment easily. 
 
-# Need statement:-Item delivery bot
-## description:-some industries are in need of a bot  which can deliver items to employees and workers
+we mainly learn:- 
 
-# Problem definition(goal):-
- Design a semi automatic item delivery bot that can carry a maximum load of 3 kg.The wheel's diameter should not exceed 6 cm,and its weight should not exceed 2kg.The size of the bot must be 2ft*2ft*1ft. It should be user friendly and feature a top cover to protect items being carried. It should include a buzzer for alerting and should display commands after delivering the items. The material chosen should be readily available and should have properties such as waterproofing and flexibility in case of damages. The bot's entire weight should be 4 to 5 kg and its cost should not exceed Rs.5000
+1.Transforming idea and knowledge into tangible form in order to achieve some objective.
 
-## Electronic components
-|Sl.no| Components|
-|----|----------|
-|1|IR sensor|
-|2|bluetooth device|
-|3|ultrasonic sensor|
-|4|arduino|
-|5|dc motors|
-|6|led|
-|7|jumper cables|
-|8|servo motors |
+2.To enhance teamwork and interpersonal skills.
 
-## Reference
-https://youtu.be/2QTqGarNZ58<br>
-https://youtu.be/E31Vzyu0gcI
+3.To incorporate the ability to identify the need, convert it into an objective statement and come up with a solution.
+
+4.To understand and apply project management concepts.
+
+# Need statement:-"Item delivery bot"
+
+## description:-"Some industries are in need of a bot which can deliver different items to employees and workers"
+
 
 
 
