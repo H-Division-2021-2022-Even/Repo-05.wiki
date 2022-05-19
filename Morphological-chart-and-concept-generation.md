@@ -18,7 +18,7 @@
 # Morphological chart:
 |Sl.No| Components| Means 1| Means 2| Means 3| Means 4|
 |-----|-----------|--------|--------|--------|--------|
-|1.| Buzzer| piezoelectric buzzer| motion sensor| magnetic buzzer | simple buzzer |
+|1.| Buzzer(when task done and when mishap)| piezoelectric buzzer| motion sensor and buzzer| magnetic buzzer | simple buzzer |
 |2.| indicator(on/off)| | power supply | battery | |
 |3.| sensor to dodge obstacles| IR sensor | ultrasonic sensor |colour sensor  |camera\ultrasonic sensor |
 |4.| sensor to detect loading and unloading| pressure sensor |button to be pressed  |vibration sensor | |
