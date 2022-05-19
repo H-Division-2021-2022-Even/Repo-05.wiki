@@ -55,7 +55,7 @@ Delivery robots can perform several tasks in hospital settings to reduce operati
 
 |Sl.No| components| description| picture|
 |----|------------|------------|--------|
-|1| Arduino| |![image](https://user-images.githubusercontent.com/105070711/169092768-fe7c3b12-6d56-4558-9dc3-ae112ea3f4e3.png)|
+|1| Arduino|Arduino is an open-source hardware and software company, project, and user community that designs and manufactures single-board microcontrollers and microcontroller kits for building digital devices.  |![image](https://user-images.githubusercontent.com/105070711/169092768-fe7c3b12-6d56-4558-9dc3-ae112ea3f4e3.png)|
 |2| servo motor| |![image](https://user-images.githubusercontent.com/105070711/169100905-3fb240f9-2db3-4932-8a6b-8a43aba3c080.png)|
 |3| stepper motor| |![image](https://user-images.githubusercontent.com/105070711/169100995-f47671af-bef5-45b0-a5f6-351bd89512ee.png)|
 |4| wires| |![image](https://user-images.githubusercontent.com/105070711/169101074-00049e94-36b7-423c-b984-0dccaa7e75d3.png)|
