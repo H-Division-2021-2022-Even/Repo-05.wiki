@@ -18,7 +18,7 @@
 # Morphological chart:
 |Sl.No| Components| Means 1| Means 2| Means 3| Means 4|
 |-----|-----------|--------|--------|--------|--------|
-|1.| Buzzer| | | | |
+|1.| Buzzer| piezoelectric buzzer  | | | |
 |2.| indicator(on/off)| | | | |
 |3.| sensor to dodge obstacles| | | | |
 |4.| sensor to detect loading and unloading| | | | |
