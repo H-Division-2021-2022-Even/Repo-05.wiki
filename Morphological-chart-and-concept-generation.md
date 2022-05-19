@@ -18,12 +18,12 @@
 # Morphological chart:
 |Sl.No| Components| Means 1| Means 2| Means 3| Means 4|
 |-----|-----------|--------|--------|--------|--------|
-|1.| Buzzer| piezoelectric buzzer  | | | |
-|2.| indicator(on/off)| | | | |
-|3.| sensor to dodge obstacles| | | | |
-|4.| sensor to detect loading and unloading| | | | |
-|5.| smooth turning| | | | |
-|6.| indicator to indicate direction to be turned| | | | |
-|7.| container| | | | |
+|1.| Buzzer| piezoelectric buzzer| motion sensor| magnetic buzzer | simple buzzer |
+|2.| indicator(on/off)| | power supply | battery | |
+|3.| sensor to dodge obstacles| IR sensor | ultrasonic sensor |colour sensor  |camera\ultrasonic sensor |
+|4.| sensor to detect loading and unloading| pressure sensor |button to be pressed  |vibration sensor | |
+|5.| smooth turning| castor wheels|servo motor  |dc motor |stepper motor |
+|6.| indicator to indicate direction to be turned|led lights |RGB lights  |led and rgb lights |light strip |
+|7.| container| foam board| plexi glass|foam boad |foam board |
 
 
