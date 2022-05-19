@@ -18,6 +18,12 @@
 # Morphological chart:
 |Sl.No| Components| Means 1| Means 2| Means 3| Means 4|
 |-----|-----------|--------|--------|--------|--------|
-|1.| 
+|1.| Buzzer| | | | |
+|2.| indicator(on/off)| | | | |
+|3.| sensor to dodge obstacles| | | | |
+|4.| sensor to detect loading and unloading| | | | |
+|5.| smooth turning| | | | |
+|6.| indicator to indicate direction to be turned| | | | |
+|7.| container| | | | |
 
 
