@@ -56,12 +56,12 @@ Delivery robots can perform several tasks in hospital settings to reduce operati
 |Sl.No| components| description| picture|
 |----|------------|------------|--------|
 |1| Arduino|Arduino is an open-source hardware and software company, project, and user community that designs and manufactures single-board microcontrollers and microcontroller kits for building digital devices.  |![image](https://user-images.githubusercontent.com/105070711/169092768-fe7c3b12-6d56-4558-9dc3-ae112ea3f4e3.png)|
-|2| servo motor| |![image](https://user-images.githubusercontent.com/105070711/169100905-3fb240f9-2db3-4932-8a6b-8a43aba3c080.png)|
-|3| stepper motor| |![image](https://user-images.githubusercontent.com/105070711/169100995-f47671af-bef5-45b0-a5f6-351bd89512ee.png)|
-|4| wires| |![image](https://user-images.githubusercontent.com/105070711/169101074-00049e94-36b7-423c-b984-0dccaa7e75d3.png)|
-|5| RGB lights| | |
-|5| ultra sonic sensor| |![image](https://user-images.githubusercontent.com/105070711/169101492-40db9142-8899-40a8-9667-0f0e51f0dec2.png)|
-|6| IR sensor| |![image](https://user-images.githubusercontent.com/105070711/169101574-902908be-468a-4a50-aaea-ebe0815f9dd4.png)|
+|2| servo motor| servo motor is a rotary actuator that allows for precise control of angular position. It consists of a motor coupled to a sensor for position feedback. It also requires a servo drive to complete the system. The drive uses the feedback sensor to precisely control the rotary position of the motor.|![image](https://user-images.githubusercontent.com/105070711/169100905-3fb240f9-2db3-4932-8a6b-8a43aba3c080.png)|
+|3| stepper motor| A stepper motor, also known as step motor or stepping motor, is a brushless DC electric motor that divides a full rotation into a number of equal steps|![image](https://user-images.githubusercontent.com/105070711/169100995-f47671af-bef5-45b0-a5f6-351bd89512ee.png)|
+|4| wires| An electrical wire is a type of conductor, which is a material that conducts electricity. In the case of household wiring, the conductor itself is usually copper or aluminum (or copper-sheathed aluminum) and is either a solid metal conductor or stranded wire.|![image](https://user-images.githubusercontent.com/105070711/169101074-00049e94-36b7-423c-b984-0dccaa7e75d3.png)|
+|5| RGB lights|RGB LED means red, blue and green LEDs. RGB LED products combine these three colors to produce over 16 million hues of light. Note that not all colors are possible. Some colors are “outside” the triangle formed by the RGB LEDs. | |
+|5| ultra sonic sensor| Ultrasonic transducers and ultrasonic sensors are devices that generate or sense ultrasound energy. They can be divided into three broad categories: transmitters, receivers and transceivers|![image](https://user-images.githubusercontent.com/105070711/169101492-40db9142-8899-40a8-9667-0f0e51f0dec2.png)|
+|6| IR sensor| An infrared (IR) sensor is an electronic device that measures and detects infrared radiation in its surrounding environment|![image](https://user-images.githubusercontent.com/105070711/169101574-902908be-468a-4a50-aaea-ebe0815f9dd4.png)|
 |7| motion sensor| |![image](https://user-images.githubusercontent.com/105070711/169101688-17ba58f9-5516-41ea-80bb-798a24ddb6c2.png)|
 |8| dc motor| |![image](https://user-images.githubusercontent.com/105070711/169101795-64e67ba5-3eb7-4aa8-8693-e44c2a47e522.png)|
 |9| led| |![image](https://user-images.githubusercontent.com/105070711/169101906-b089ad2c-896c-418d-8e29-541017786902.png)|
