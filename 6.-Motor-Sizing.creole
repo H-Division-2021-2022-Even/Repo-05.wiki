@@ -1,4 +1,4 @@
-|Sl.no|Name of items|Specifications|Current specifications|Quality|Weight|
+|Sl.no|Name of items|Specifications|Current specifications|Quantity|Weight|
 |-----|-------------|--------------|----------------------|-------|------|
 |1|IR sensor||20mA (5V DC)||5.06g without cable/7.88g with cable|
 |2|Ultrasonic sensor||15mA (5V DC)||250 g|
