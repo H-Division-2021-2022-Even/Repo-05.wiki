@@ -1,4 +1,4 @@
-|Sl.no|Name of items| Specifications| Current specifications| Quantity| Weight|
+|Sl.no| Name of items| Specifications| Current specifications| Quantity| Weight|
 |1|IR sensor||20mA (5V DC)|2|5.06g without cable/7.88g with cable|
 |2|Ultrasonic sensor||15mA (5V DC)|1|250 g|
 |3|Buzzer(Magnetic)||>20mA (1.5V-12V)|1|1.6 g|
@@ -6,3 +6,5 @@
 |5|Arduino||200mA-250mA|1|25 g|
 |6|Relay||1A-2.5A|2|400 g|
 |7|Motor||30rpm-800mA and 60rpm-300mA|2|30rpm-125g and 60rpm-125g|
+
+
